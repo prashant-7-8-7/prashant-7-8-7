@@ -153,17 +153,17 @@ My aim is to make small, useful systems that I can run, inspect, and improve. I'
 ## GitHub activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/activity-dark-ac06779a1d5efd7b.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/generated/activity-light-7b2d5b23fbf97d99.svg" />
-  <img src="assets/generated/activity-dark-ac06779a1d5efd7b.svg" alt="GitHub contribution summary, generated from my actual contribution calendar. The image states its update date." width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/activity-dark-bb26413c6ae0c55a.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/generated/activity-light-646a4643eb34b390.svg" />
+  <img src="assets/generated/activity-dark-bb26413c6ae0c55a.svg" alt="GitHub contribution summary, generated from my actual contribution calendar. The image states its update date." width="100%" />
 </picture>
 
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/contributions-3d-dark-12d778fe84832978.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/generated/contributions-3d-light-05439fc0936c9c9c.svg" />
-  <img src="assets/generated/contributions-3d-dark-12d778fe84832978.svg" alt="My real GitHub contribution calendar in 3D, with animated growing columns, contribution breakdown, and repository language distribution." width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/contributions-3d-dark-e49074adda7b9e9a.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/generated/contributions-3d-light-98bd4169ccb4f150.svg" />
+  <img src="assets/generated/contributions-3d-dark-e49074adda7b9e9a.svg" alt="My real GitHub contribution calendar in 3D, with animated growing columns, contribution breakdown, and repository language distribution." width="100%" />
 </picture>
 
 <p align="center"><sub>Real contribution data · generated with <a href="https://github.com/yoshi389111/github-profile-3d-contrib">Yoshi's 3D Contrib</a> · <a href="PROFILE_GUIDE.md#activity-refresh">refresh details</a></sub></p>
